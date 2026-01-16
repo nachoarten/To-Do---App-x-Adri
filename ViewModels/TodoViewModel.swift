@@ -1,4 +1,4 @@
-import Foundation
+import SwiftUI
 
 final class TodoViewModel: ObservableObject {
     @Published private(set) var items: [TodoItem] = []
@@ -28,13 +28,6 @@ final class TodoViewModel: ObservableObject {
         items[index].isCompleted.toggle()
         withAnimation(.spring(response: 0.3, dampingFraction: 0.75)) {
             normalizeOrder()
-        }
-        persist()
-    }
-
-    func delete(at offsets: IndexSet) {
-        withAnimation(.spring(response: 0.3, dampingFraction: 0.85)) {
-            items.remove(atOffsets: offsets)
         }
         persist()
     }

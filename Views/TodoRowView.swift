@@ -11,7 +11,7 @@ struct TodoRowView: View {
                 Button(action: onToggle) {
                     ZStack {
                         Circle()
-                            .strokeBorder(AppTheme.accent.opacity(item.isCompleted ? 0.4 : 1), lineWidth: 2)
+                            .strokeBorder(AppTheme.accent.opacity(item.isCompleted ? 0.35 : 1), lineWidth: 2)
                             .frame(width: 22, height: 22)
                         if item.isCompleted {
                             Circle()
@@ -47,7 +47,7 @@ struct TodoRowView: View {
             )
             .overlay(alignment: .bottom) {
                 LinearGradient(
-                    colors: [AppTheme.separatorStart.opacity(0.4), AppTheme.separatorEnd],
+                    colors: [AppTheme.separatorStart.opacity(0.35), AppTheme.separatorEnd],
                     startPoint: .leading,
                     endPoint: .trailing
                 )

@@ -1,14 +1,14 @@
 import SwiftUI
 
 enum AppTheme {
-    static let background = Color(hex: 0xFAF8F3, darkHex: 0x1A1A1A)
-    static let surface = Color(hex: 0xFFFFFF, darkHex: 0x222222)
-    static let textPrimary = Color(hex: 0x2C2C2C, darkHex: 0xF5F3ED)
-    static let textSecondary = Color(hex: 0x6E6E6E, darkHex: 0xB8B3AA)
-    static let accent = Color(hex: 0x6B8EFF, darkHex: 0x8DA8FF)
-    static let completed = Color(hex: 0x9A9A9A, darkHex: 0x7F7B74)
-    static let separatorStart = Color(hex: 0x6B8EFF, darkHex: 0x8DA8FF)
-    static let separatorEnd = Color(hex: 0x6B8EFF, darkHex: 0x8DA8FF).opacity(0.1)
+    static let background = Color(hex: 0xF8F6F1, darkHex: 0x171717)
+    static let surface = Color(hex: 0xFFFFFF, darkHex: 0x232323)
+    static let textPrimary = Color(hex: 0x1F1F1F, darkHex: 0xF3F0E8)
+    static let textSecondary = Color(hex: 0x6A6A6A, darkHex: 0xB2ADA2)
+    static let accent = Color(hex: 0x6C7DFF, darkHex: 0x92A2FF)
+    static let completed = Color(hex: 0x9B9B9B, darkHex: 0x7C776F)
+    static let separatorStart = Color(hex: 0x6C7DFF, darkHex: 0x92A2FF)
+    static let separatorEnd = Color(hex: 0x6C7DFF, darkHex: 0x92A2FF).opacity(0.12)
 }
 
 extension Color {

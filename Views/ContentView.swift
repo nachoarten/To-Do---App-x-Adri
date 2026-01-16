@@ -30,7 +30,7 @@ struct ContentView: View {
 
     private var header: some View {
         VStack(spacing: 6) {
-            Text("Mis Tareas")
+            Text("Lista diaria")
                 .font(.system(size: 18, weight: .bold, design: .rounded))
                 .foregroundColor(AppTheme.textPrimary)
 
@@ -40,7 +40,7 @@ struct ContentView: View {
                     .frame(width: 4, height: 4)
                 Rectangle()
                     .fill(AppTheme.accent.opacity(0.3))
-                    .frame(width: 36, height: 1)
+                    .frame(width: 38, height: 1)
                 Circle()
                     .fill(AppTheme.accent.opacity(0.35))
                     .frame(width: 3, height: 3)
@@ -77,11 +77,11 @@ struct ContentView: View {
 
     private var emptyState: some View {
         VStack(spacing: 12) {
-            Image(systemName: "checkmark.circle")
+            Image(systemName: "sparkles")
                 .font(.system(size: 34, weight: .light))
                 .foregroundColor(AppTheme.accent.opacity(0.7))
                 .padding(.bottom, 4)
-            Text("Tu lista está tranquila.")
+            Text("Todo en calma.")
                 .font(.system(size: 16, weight: .semibold, design: .rounded))
                 .foregroundColor(AppTheme.textPrimary)
             Text("Agrega una tarea para empezar.")

@@ -17,7 +17,11 @@ App minimalista de lista de tareas para iPhone, creada con SwiftUI y MVVM.
 - Xcode 15+
 - iOS 17+
 
-## Cómo ejecutar
-1. Abre el proyecto en Xcode.
-2. Selecciona un simulador o dispositivo.
-3. Ejecuta con `Run`.
+## Cómo correrlo en tu Mac (desde código)
+1. Abre Xcode → `File > New > Project...`
+2. Elige **iOS > App**.
+3. Interface: **SwiftUI**, Language: **Swift**.
+4. Guarda el proyecto dentro de esta carpeta del repo.
+5. Elimina los archivos creados por el template (`ContentView.swift` y el `App`).
+6. Arrastra `Models`, `ViewModels`, `Views`, `Utilities` y `TodoApp.swift` al proyecto.
+7. Selecciona un simulador y presiona `Run` (⌘R).
